@@ -23,5 +23,5 @@ powerbi:
 	$(PYTHON) src/powerbi_extracts.py
 
 notebooks:
-	$(PYTHON) -m jupyter nbconvert --execute --to notebook --inplace notebooks/01_eda.ipynb
-	$(PYTHON) -m jupyter nbconvert --execute --to notebook --inplace notebooks/02_nlp.ipynb
+	$(PYTHON) -m nbconvert --execute --to notebook --inplace notebooks/01_eda.ipynb
+	$(PYTHON) -m nbconvert --execute --to notebook --inplace notebooks/02_nlp.ipynb
