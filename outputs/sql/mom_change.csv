@@ -1,0 +1,17 @@
+month,product_short,complaints,prev_month,mom_change,mom_pct
+2026-03,Checking / savings,7822,,,
+2026-04,Checking / savings,7674,7822.0,-148.0,-1.9
+2026-05,Checking / savings,7197,7674.0,-477.0,-6.2
+2026-06,Checking / savings,7671,7197.0,474.0,6.6
+2026-03,Credit card,8325,,,
+2026-04,Credit card,8229,8325.0,-96.0,-1.2
+2026-05,Credit card,7919,8229.0,-310.0,-3.8
+2026-06,Credit card,7453,7919.0,-466.0,-5.9
+2026-03,Money transfer,3396,,,
+2026-04,Money transfer,3457,3396.0,61.0,1.8
+2026-05,Money transfer,3215,3457.0,-242.0,-7.0
+2026-06,Money transfer,3037,3215.0,-178.0,-5.5
+2026-03,Prepaid card,461,,,
+2026-04,Prepaid card,457,461.0,-4.0,-0.9
+2026-05,Prepaid card,496,457.0,39.0,8.5
+2026-06,Prepaid card,523,496.0,27.0,5.4
