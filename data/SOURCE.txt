@@ -1,0 +1,9 @@
+CFPB Consumer Complaint Database, FOIA narratives archive
+https://www.consumerfinance.gov/foia-requests/foia-electronic-reading-room/cfpb-consumer-complaint-database-narratives-archive/
+
+License: US government work, public domain. CFPB also marks the live database CC0.
+Sample: complaints received March-June 2026 for credit card, checking or savings,
+money transfer / virtual currency, and prepaid card. 77,332 rows, 33,517 with a narrative.
+
+Live API (no narratives as of late 2026):
+https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/
