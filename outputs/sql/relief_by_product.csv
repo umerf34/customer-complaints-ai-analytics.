@@ -1,0 +1,21 @@
+product_short,company_response,complaints,pct_of_product
+Checking / savings,Closed with explanation,24652,81.2
+Checking / savings,Closed with monetary relief,3990,13.1
+Checking / savings,Closed with non-monetary relief,1635,5.4
+Checking / savings,Untimely response,44,0.1
+Checking / savings,In progress,43,0.1
+Credit card,Closed with explanation,23578,73.9
+Credit card,Closed with monetary relief,5118,16.0
+Credit card,Closed with non-monetary relief,2966,9.3
+Credit card,Untimely response,147,0.5
+Credit card,In progress,117,0.4
+Money transfer,Closed with explanation,11088,84.6
+Money transfer,Closed with monetary relief,1150,8.8
+Money transfer,Closed with non-monetary relief,798,6.1
+Money transfer,Untimely response,51,0.4
+Money transfer,In progress,18,0.1
+Prepaid card,Closed with explanation,1559,80.5
+Prepaid card,Closed with monetary relief,219,11.3
+Prepaid card,Closed with non-monetary relief,140,7.2
+Prepaid card,Untimely response,16,0.8
+Prepaid card,In progress,3,0.2
